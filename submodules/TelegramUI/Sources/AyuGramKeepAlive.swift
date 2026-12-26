@@ -1017,11 +1017,12 @@ final class AyuGramBackgroundNotifier {
     private func deliver(content: UNMutableNotificationContent, identifier: String, title: String, conversationId: String, avatar: Data?, picture: Data?, retry: @escaping () -> Signal<Bool, NoError>) {
         let plain = (content.copy() as? UNNotificationContent) ?? content
         var result: UNNotificationContent = content
-        let allowsCommunication = AyuGramBackgroundNotifier.isEnabled && AyuGramSecurity.allowsCommunicationNotifications
+        let classicNotifications = AyuGramSettings.shared.extra.classicNotifications
+        let allowsCommunication = AyuGramBackgroundNotifier.isEnabled && AyuGramSecurity.allowsCommunicationNotifications && !classicNotifications
         var attachment: (data: Data, pathExtension: String)?
         if let picture {
             attachment = (picture, "jpg")
-        } else if let avatar, !allowsCommunication {
+        } else if let avatar, !allowsCommunication, !classicNotifications {
             attachment = (avatar, "png")
         }
         if let attachment {

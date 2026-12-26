@@ -463,6 +463,8 @@ public struct AyuGramExtraSettings: Codable, Equatable {
     public var accentPerAccount = false
     public var hidePaidReactionGlow = false
     public var translateInputButton = false
+    /// Plain notification banners: no Communication style and no avatar attachment, media stays attached.
+    public var classicNotifications = true
     /// Keeps the app running in the background with silent audio and posts local notifications: 0 off, -1 always, else minutes after leaving the app.
 
     public var sendsSilently: Bool {
@@ -521,6 +523,7 @@ public struct AyuGramExtraSettings: Codable, Equatable {
         self.accentPerAccount = try container.decodeIfPresent(Bool.self, forKey: .accentPerAccount) ?? defaults.accentPerAccount
         self.hidePaidReactionGlow = try container.decodeIfPresent(Bool.self, forKey: .hidePaidReactionGlow) ?? defaults.hidePaidReactionGlow
         self.translateInputButton = try container.decodeIfPresent(Bool.self, forKey: .translateInputButton) ?? defaults.translateInputButton
+        self.classicNotifications = try container.decodeIfPresent(Bool.self, forKey: .classicNotifications) ?? defaults.classicNotifications
     }
 }
 

@@ -77,7 +77,7 @@ public enum AyuGramSettingsBackup {
             "legacyPlayer", "lyricsRomanization", "musicLinkCards", "musicIsland", "linkedPostMedia", "localEdit",
             "stripMediaMetadata", "randomFileNames", "cleanTrackingLinks", "blurAppSwitcher", "hidePhoneWhileRecording", "noVoiceAutoplay",
             "rememberPlaybackSpeed", "playerKeepScreenOn", "disableHaptics", "accentPerAccount", "hidePaidReactionGlow",
-            "translateInputButton"
+            "translateInputButton", "classicNotifications"
         ],
         "ayuGram.sending.v1": ["antiCaps", "capitalizeFirst", "tidySpaces", "keepInlineCaption"]
     ]

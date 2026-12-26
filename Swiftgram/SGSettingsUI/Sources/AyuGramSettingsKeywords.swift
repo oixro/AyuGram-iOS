@@ -25,6 +25,7 @@ let ayuSearchToggleKeywords: [String: [String]] = [
     "repeatMessage": ["повторить", "повтор сообщения", "+1", "repeat"],
     "confirmStickers": ["подтверждение стикеров", "случайно отправил стикер", "stickers confirm"],
     "confirmGifs": ["гифки", "гиф", "gif", "gifs confirm", "подтверждение гифок"],
+    "classicNotifications": ["уведомления", "классические уведомления", "аватарка", "баннер", "notification style", "classic notifications", "notifications", "avatar"],
     "stripMediaMetadata": ["метаданные", "exif", "геолокация фото", "gps", "данные камеры", "дата съёмки", "metadata", "location", "camera data"],
     "randomFileNames": ["имя файла", "случайное имя", "название файла", "file name", "random name", "rename"],
     "cleanTrackingLinks": ["ссылки", "utm", "fbclid", "трекинг", "метки слежки", "чистые ссылки", "tracking", "clean links"],

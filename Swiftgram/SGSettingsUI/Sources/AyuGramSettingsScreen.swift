@@ -77,7 +77,7 @@ private enum AyuScreenToggle: Equatable {
     case ignoreProtection, screenshots, ignoreIOSRestrictions, sensitiveContent, nsfwFilter, loudWarning
     case history, premium
     case scheduleInGhost, disableAds, disableLinkWarning, disableGreeting, dimDeleted, repeatMessage, confirmStickers, confirmGifs, confirmRead, linkedPostMedia, localEdit
-    case stripMediaMetadata, randomFileNames, cleanTrackingLinks, blurAppSwitcher, hidePhoneWhileRecording, noVoiceAutoplay, rememberPlaybackSpeed, playerKeepScreenOn, disableHaptics, accentPerAccount, hidePaidReactionGlow, translateInputButton
+    case stripMediaMetadata, randomFileNames, cleanTrackingLinks, blurAppSwitcher, hidePhoneWhileRecording, noVoiceAutoplay, rememberPlaybackSpeed, playerKeepScreenOn, disableHaptics, accentPerAccount, hidePaidReactionGlow, translateInputButton, classicNotifications
     case anonymousStats, assistantBubble, disableLiquidGlass, androidInterface, virtualKeyboard, chatCopilot, styleLearning, aiChatCommand, aiSignature
     case server, checkLinks, scriptGuard, sessionGuard, cap60, aiServerHelp, legacyLayout, profileV2, chatListV2, legacyPlayer, lyricsRomanization, appleMusic, musicLinkCards, musicIsland, thermalAdaptive, backgroundPause, heatGuard, powerAll, lowPowerAsHeat
 }
@@ -413,6 +413,7 @@ private func ayuScreenAllEntries(data: PresentationData, privacy: AyuGramPrivacy
     entries.append(.link(id: 4385, section: .chats, link: .floatingWindow, symbol: "pip.fill", tint: .blue, title: s("Ayu.Floating.Title"), label: s(AyuGramFloatingCorner.current.titleKey)))
     let notifyRules = AyuGramNotificationRules.current
     entries.append(.link(id: 4386, section: .chats, link: .notificationRules, symbol: "bell.badge.fill", tint: .red, title: s("Ayu.NotifyRules.Title"), label: notifyRules.quietHours || notifyRules.keywordFilter || notifyRules.alertsEnabled ? s("Ayu.NotifyRules.On") : ""))
+    entries.append(.toggle(id: 4389, section: .chats, key: .classicNotifications, symbol: "bell.fill", tint: .blue, title: s("Ayu.ClassicNotifications"), subtitle: s("Ayu.ClassicNotificationsInfo"), value: extra.classicNotifications, enabled: true))
     entries.append(.footer(id: 439, section: .chats, text: s("Ayu.LocalOnly")))
 
     entries.append(.header(id: 4391, section: .playback, text: s("Ayu.Playback.Section")))
@@ -606,6 +607,7 @@ private func ayuScreenApplyToggle(context: AccountContext, key: AyuScreenToggle,
     case .accentPerAccount: settings.updateExtra { $0.accentPerAccount = value }
     case .hidePaidReactionGlow: settings.updateExtra { $0.hidePaidReactionGlow = value }
     case .translateInputButton: settings.updateExtra { $0.translateInputButton = value }
+    case .classicNotifications: settings.updateExtra { $0.classicNotifications = value }
     case .confirmRead: settings.updateExtra { $0.confirmReadReceipt = value }
     case .anonymousStats: settings.updateExtra { $0.anonymousStats = value }
     case .server: AyuGramServerSwitch.set(context: context, value: value, present: present)
@@ -1375,7 +1377,8 @@ private let ayuDeepToggles: [(String, AyuScreenToggle, String, Bool)] = [
     ("musicisland", .musicIsland, "Ayu.MusicIsland", false),
     ("applemusic", .appleMusic, "Ayu.AppleMusic", false),
     ("disableliquidglass", .disableLiquidGlass, "Ayu.DisableLiquidGlass", true),
-    ("virtualkeyboard", .virtualKeyboard, "Ayu.VirtualKeyboard", true)
+    ("virtualkeyboard", .virtualKeyboard, "Ayu.VirtualKeyboard", true),
+    ("classicnotifications", .classicNotifications, "Ayu.ClassicNotifications", false)
 ]
 
 private let ayuDeepMessageStyle = "messagestyle"

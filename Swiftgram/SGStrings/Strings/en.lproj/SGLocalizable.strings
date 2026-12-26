@@ -1995,6 +1995,8 @@
 "Ayu.TikTok.ErrorNotFound" = "The video wasn't found. It may be private or deleted.";
 "Ayu.TikTok.ErrorNetwork" = "The download failed. Check your connection and try again.";
 "Ayu.NotifyRules.Title" = "Notification Rules";
+"Ayu.ClassicNotifications" = "Classic notifications";
+"Ayu.ClassicNotificationsInfo" = "Plain banners without the sender's avatar and without the Communication style. Photos and videos stay attached.";
 "Ayu.NotifyRules.On" = "On";
 "Ayu.NotifyRules.Quiet.Header" = "QUIET HOURS";
 "Ayu.NotifyRules.Quiet.Toggle" = "Quiet Hours";

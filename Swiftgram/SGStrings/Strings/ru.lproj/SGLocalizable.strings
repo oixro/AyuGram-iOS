@@ -1990,6 +1990,8 @@
 "Ayu.TikTok.ErrorNotFound" = "Видео не найдено. Возможно, оно закрыто или удалено.";
 "Ayu.TikTok.ErrorNetwork" = "Не получилось скачать. Проверь интернет и попробуй ещё раз.";
 "Ayu.NotifyRules.Title" = "Правила уведомлений";
+"Ayu.ClassicNotifications" = "Классические уведомления";
+"Ayu.ClassicNotificationsInfo" = "Обычные баннеры без аватарки отправителя и без стиля «Сообщения». Фото и видео остаются.";
 "Ayu.NotifyRules.On" = "Вкл.";
 "Ayu.NotifyRules.Quiet.Header" = "ТИХИЕ ЧАСЫ";
 "Ayu.NotifyRules.Quiet.Toggle" = "Тихие часы";
