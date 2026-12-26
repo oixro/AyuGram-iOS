@@ -433,6 +433,8 @@
 "Ayu.Repeat" = "Повторить";
 "Ayu.ConfirmStickers" = "Подтверждать отправку стикеров";
 "Ayu.ConfirmGifs" = "Подтверждать отправку GIF";
+"Ayu.ClassicNotifications" = "Классические уведомления";
+"Ayu.ClassicNotificationsInfo" = "Обычные баннеры без аватарки отправителя и без стиля «Сообщения». Фото и видео остаются.";
 "Ayu.ConfirmSticker" = "Отправить этот стикер?";
 "Ayu.ConfirmGif" = "Отправить этот GIF?";
 "Ayu.Send" = "Отправить";

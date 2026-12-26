@@ -67,6 +67,7 @@ private enum AyuScreenToggle: Equatable {
     case ignoreProtection, screenshots
     case history, premium
     case scheduleInGhost, disableAds, disableLinkWarning, disableGreeting, dimDeleted, repeatMessage, confirmStickers, confirmGifs, confirmRead
+    case classicNotifications
     case anonymousStats, assistantBubble, disableLiquidGlass, chatCopilot, styleLearning
     case checkLinks, scriptGuard, sessionGuard, cap60, aiServerHelp
 }
@@ -248,6 +249,7 @@ private func ayuScreenAllEntries(data: PresentationData, privacy: AyuGramPrivacy
     entries.append(.toggle(id: 436, section: .chats, key: .repeatMessage, symbol: "arrow.2.squarepath", tint: .indigo, title: s("Ayu.RepeatMessage"), subtitle: nil, value: extra.repeatMessage, enabled: true))
     entries.append(.toggle(id: 437, section: .chats, key: .confirmStickers, symbol: "face.smiling.inverse", tint: .pink, title: s("Ayu.ConfirmStickers"), subtitle: nil, value: extra.confirmStickers, enabled: true))
     entries.append(.toggle(id: 438, section: .chats, key: .confirmGifs, symbol: "play.rectangle.fill", tint: .purple, title: s("Ayu.ConfirmGifs"), subtitle: nil, value: extra.confirmGifs, enabled: true))
+    entries.append(.toggle(id: 4389, section: .chats, key: .classicNotifications, symbol: "bell.fill", tint: .blue, title: s("Ayu.ClassicNotifications"), subtitle: s("Ayu.ClassicNotificationsInfo"), value: extra.classicNotifications, enabled: true))
     entries.append(.footer(id: 439, section: .chats, text: s("Ayu.LocalOnly")))
 
     let ai = AyuGramAssistantConfig.current
@@ -343,6 +345,7 @@ private func ayuScreenApplyToggle(context: AccountContext, key: AyuScreenToggle,
     case .repeatMessage: settings.updateExtra { $0.repeatMessage = value }
     case .confirmStickers: settings.updateExtra { $0.confirmStickers = value }
     case .confirmGifs: settings.updateExtra { $0.confirmGifs = value }
+    case .classicNotifications: settings.updateExtra { $0.classicNotifications = value }
     case .confirmRead: settings.updateExtra { $0.confirmReadReceipt = value }
     case .anonymousStats: settings.updateExtra { $0.anonymousStats = value }
     case .checkLinks: AyuGramLinkSafety.checkLinks = value
@@ -732,7 +735,8 @@ private let ayuDeepToggles: [(String, AyuScreenToggle, String, Bool)] = [
     ("checklinks", .checkLinks, "Ayu.Guard.CheckLinks", false),
     ("scriptguard", .scriptGuard, "Ayu.Guard.Script", false),
     ("sessionguard", .sessionGuard, "Ayu.Guard.Session", false),
-    ("disableliquidglass", .disableLiquidGlass, "Ayu.DisableLiquidGlass", true)
+    ("disableliquidglass", .disableLiquidGlass, "Ayu.DisableLiquidGlass", true),
+    ("classicnotifications", .classicNotifications, "Ayu.ClassicNotifications", false)
 ]
 
 private func ayuDeepTitle(_ key: String, locale: String) -> String {

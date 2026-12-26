@@ -438,6 +438,8 @@
 "Ayu.Repeat" = "Repeat";
 "Ayu.ConfirmStickers" = "Confirm sending stickers";
 "Ayu.ConfirmGifs" = "Confirm sending GIFs";
+"Ayu.ClassicNotifications" = "Classic notifications";
+"Ayu.ClassicNotificationsInfo" = "Plain banners without the sender's avatar and without the Communication style. Photos and videos stay attached.";
 "Ayu.ConfirmSticker" = "Send this sticker?";
 "Ayu.ConfirmGif" = "Send this GIF?";
 "Ayu.Send" = "Send";
