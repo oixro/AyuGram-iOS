@@ -404,6 +404,8 @@
 "Ayu.Repeat" = "Повторити";
 "Ayu.ConfirmStickers" = "Підтверджувати надсилання стікерів";
 "Ayu.ConfirmGifs" = "Підтверджувати надсилання GIF";
+"Ayu.ClassicNotifications" = "Класичні сповіщення";
+"Ayu.ClassicNotificationsInfo" = "Звичайні банери без аватарки відправника та без стилю «Повідомлення». Фото й відео залишаються.";
 "Ayu.ConfirmSticker" = "Надіслати цей стікер?";
 "Ayu.ConfirmGif" = "Надіслати цей GIF?";
 "Ayu.Send" = "Надіслати";
