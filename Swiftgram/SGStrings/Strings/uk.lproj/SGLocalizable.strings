@@ -1504,6 +1504,8 @@
 "Ayu.TikTok.ErrorNotFound" = "Відео не знайдено. Можливо, воно закрите або видалене.";
 "Ayu.TikTok.ErrorNetwork" = "Не вдалося завантажити. Перевір інтернет і спробуй ще раз.";
 "Ayu.NotifyRules.Title" = "Правила сповіщень";
+"Ayu.ClassicNotifications" = "Класичні сповіщення";
+"Ayu.ClassicNotificationsInfo" = "Звичайні банери без аватарки відправника та без стилю «Повідомлення». Фото й відео залишаються.";
 "Ayu.NotifyRules.On" = "Увімк.";
 "Ayu.NotifyRules.Quiet.Header" = "ТИХІ ГОДИНИ";
 "Ayu.NotifyRules.Quiet.Toggle" = "Тихі години";
